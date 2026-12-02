@@ -1,1 +1,204 @@
+---
+---
 
+@import "{{ site.theme }}";
+
+/* Paleta Azul y Negro */
+:root {
+  --bg-negro: #070b14;
+  --bg-tarjeta: #0d1526;
+  --azul-oscuro: #0a192f;
+  --azul-medio: #1d4ed8;
+  --azul-brillante: #38bdf8;
+  --borde-azul: #1e3a8a;
+  --texto-principal: #e2e8f0;
+  --texto-secundario: #94a3b8;
+}
+
+body {
+  background-color: var(--bg-negro);
+  color: var(--texto-principal);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+}
+
+/* Encabezado principal (Banner) */
+.page-header {
+  background-color: #050811;
+  background-image: linear-gradient(135deg, #020617 0%, #0f172a 45%, #1e3a8a 100%);
+  border-bottom: 2px solid var(--azul-brillante);
+  padding: 2.5rem 1.5rem;
+}
+
+.project-name {
+  color: #ffffff;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 12px rgba(56, 189, 248, 0.35);
+}
+
+.project-tagline {
+  color: #bae6fd;
+  opacity: 0.95;
+}
+
+.page-header .btn {
+  background-color: rgba(15, 23, 42, 0.75);
+  border: 1px solid var(--azul-brillante);
+  color: #ffffff;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+}
+
+.page-header .btn:hover {
+  background-color: var(--azul-medio);
+  border-color: #7dd3fc;
+  transform: translateY(-1px);
+}
+
+/* Contenedor principal */
+.main-content {
+  max-width: 980px;
+  background-color: var(--bg-tarjeta);
+  margin: 2rem auto;
+  padding: 2.5rem;
+  border-radius: 14px;
+  border: 1px solid var(--borde-azul);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65);
+}
+
+/* Títulos */
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4 {
+  color: var(--azul-brillante);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+  padding-bottom: 0.35rem;
+  margin-top: 1.8rem;
+}
+
+/* Enlaces */
+.main-content a {
+  color: #60a5fa;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.main-content a:hover {
+  color: #93c5fd;
+  text-decoration: underline;
+}
+
+/* Tablas (Integrantes, Comparativas, etc.) */
+.main-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  background-color: #09101f;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--borde-azul);
+}
+
+.main-content table th {
+  background: linear-gradient(90deg, #0f172a, #1e3a8a);
+  color: #ffffff;
+  font-weight: 600;
+  text-align: left;
+  padding: 12px 15px;
+  border-bottom: 2px solid var(--azul-brillante);
+}
+
+.main-content table td {
+  padding: 11px 15px;
+  border-bottom: 1px solid #172554;
+  color: var(--texto-principal);
+}
+
+.main-content table tr:nth-child(even) {
+  background-color: #0c1428;
+}
+
+.main-content table tr:hover {
+  background-color: #132242;
+}
+
+/* Bloques de código y comandos */
+.main-content pre {
+  background-color: #030712;
+  border: 1px solid #1e3a8a;
+  border-left: 4px solid var(--azul-brillante);
+  border-radius: 8px;
+  padding: 1rem;
+  color: #e2e8f0;
+}
+
+.main-content code {
+  background-color: #0f172a;
+  color: #7dd3fc;
+  padding: 0.2rem 0.45rem;
+  border-radius: 5px;
+  border: 1px solid #1e293b;
+}
+
+.main-content pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #e2e8f0;
+}
+
+/* Citas / Notas destacadas */
+.main-content blockquote {
+  background-color: #0a1428;
+  border-left: 4px solid var(--azul-medio);
+  color: #cbd5e1;
+  padding: 0.8rem 1.2rem;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Imágenes (capturas de terminal) */
+.main-content img {
+  border-radius: 8px;
+  border: 1px solid var(--borde-azul);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+  margin: 0.75rem 0;
+}
+
+/* Videos embebidos responsivos */
+.main-content iframe {
+  max-width: 100%;
+  border-radius: 10px;
+  border: 2px solid var(--borde-azul);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* Pie de página */
+.site-footer {
+  border-top: 1px solid var(--borde-azul);
+  color: var(--texto-secundario);
+}
+
+/* Barra de navegación rápida opcional */
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 1rem 0 1.8rem 0;
+}
+
+.nav-bar a {
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  color: #ffffff !important;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #38bdf8;
+  font-size: 0.92rem;
+  text-decoration: none !important;
+  transition: 0.2s;
+}
+
+.nav-bar a:hover {
+  background: #2563eb;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
+}
