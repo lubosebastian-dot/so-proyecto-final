@@ -197,6 +197,43 @@ body {
   text-decoration: none !important;
   transition: 0.2s;
 }
+/* Forzar fondo oscuro en tablas, celdas y código inline */
+.main-content table,
+.main-content table thead,
+.main-content table tbody,
+.main-content table tr,
+.main-content table th,
+.main-content table td {
+  background-color: #0b1324 !important;
+  background-image: none !important;
+  color: #e2e8f0 !important;
+  border-color: #1e3a8a !important;
+}
+
+.main-content table th {
+  background: linear-gradient(90deg, #0f172a, #1e3a8a) !important;
+  color: #ffffff !important;
+}
+
+.main-content table tr:nth-child(even) td {
+  background-color: #09101f !important;
+}
+
+.main-content table tr:hover td {
+  background-color: #132242 !important;
+}
+
+.main-content p code,
+.main-content li code,
+.main-content td code {
+  background-color: #0f172a !important;
+  color: #7dd3fc !important;
+  border: 1px solid #1e3a8a !important;
+}
+
+.main-content strong {
+  color: #ffffff;
+!important }
 
 .nav-bar a:hover {
   background: #2563eb;
