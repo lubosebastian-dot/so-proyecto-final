@@ -5,6 +5,7 @@
   <a href="https://lubosebastian-dot.github.io/so-proyecto-final/sprint-2.html"> Sprint 2: Servicios ⚙️ </a>
   <a href="https://lubosebastian-dot.github.io/so-proyecto-final/sprint-3.html"> Sprint 3: Cierre 🚪 </a>
 </div>
+
 # Ficha de verificación de versión - Grupo 07
 
 *Fecha de consulta de fuentes oficiales: 19 de noviembre de 2026.*
