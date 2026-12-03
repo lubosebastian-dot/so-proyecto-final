@@ -4,12 +4,13 @@
 
 ## Navegación
 <div class="nav-bar">
-  <a href="./">🏠 Inicio</a>
-  <a href="plan/plan-de-trabajo.html">📋 Plan de trabajo</a>
-  <a href="plan/ficha-version.html">🖥️ Ficha de versión</a>
-  <a href="sprint-1.html">🚀 Sprint 1: Montaje</a>
-  <a href="sprint-2.html">⚙️ Sprint 2: Servicios</a>
-  <a href="sprint-3.html">☸️ Sprint 3: Cierre</a> 
+  <a href="https://lubosebastian-dot.github.io/so-proyecto-final/">Inicio</a>
+  <a href="https://lubosebastian-dot.github.io/so-proyecto-final/plan/plan-de-trabajo.html">Plan de trabajo</a>
+  <a href="https://lubosebastian-dot.github.io/so-proyecto-final/plan/ficha-version.html">Ficha de versión</a>
+  <a href="https://lubosebastian-dot.github.io/so-proyecto-final/sprint-1.html">Sprint 1: Montaje</a>
+  <a href="https://lubosebastian-dot.github.io/so-proyecto-final/sprint-2.html">Sprint 2: Servicios</a>
+  <a href="https://lubosebastian-dot.github.io/so-proyecto-final/sprint-3.html">Sprint 3: Cierre</a>
+</div>
 </div>
 ## Objetivo
 Montar dos máquinas virtuales Linux en VirtualBox, configurar sus servicios y seguridad, publicar una imagen propia en Docker Hub, desplegarla en Kubernetes y documentar el proceso en este sitio web.
