@@ -13,6 +13,7 @@
 </div>
 ## Objetivo
 Montar dos máquinas virtuales Linux en VirtualBox, configurar sus servicios y seguridad, publicar una imagen propia en Docker Hub, desplegarla en Kubernetes y documentar el proceso en este sitio web.
+
 <style>
   table, thead, tbody, tr, th, td {
     background-color: #0b1324 !important;
