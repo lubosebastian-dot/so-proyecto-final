@@ -1,4 +1,3 @@
-<div class="nav-bar">
  <div class="nav-bar">
   <a href="https://lubosebastian-dot.github.io/so-proyecto-final/"> Inicio 🏠 </a>
   <a href="https://lubosebastian-dot.github.io/so-proyecto-final/plan/plan-de-trabajo.html"> Plan de trabajo 📋 </a>
