@@ -1,6 +1,6 @@
 # Proyecto Final — Sistemas Operativos (Semestre 2-2026)
 
-**Universidad del Valle** | **Grupo:*** 7
+**Universidad del Valle** | **Grupo:** 7
 
 ## Navegación
 <div class="nav-bar">
