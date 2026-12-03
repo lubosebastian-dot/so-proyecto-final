@@ -6,7 +6,35 @@
   <a href="sprint-2.html">⚙️ Sprint 2: Servicios</a>
   <a href="sprint-3.html">☸️ Sprint 3: Cierre</a>
 </div>
+
 # Plan de trabajo - Grupo 07
+
+<style>
+  table, thead, tbody, tr, th, td {
+    background-color: #0b1324 !important;
+    background: #0b1324 !important;
+    color: #e2e8f0 !important;
+    border-color: #1e3a8a !important;
+  }
+  th {
+    background-color: #172554 !important;
+    background: linear-gradient(90deg, #0f172a, #1e3a8a) !important;
+    color: #ffffff !important;
+  }
+  tr:nth-child(even), tr:nth-child(even) td {
+    background-color: #09101f !important;
+    background: #09101f !important;
+  }
+  tr:hover, tr:hover td {
+    background-color: #132242 !important;
+    background: #132242 !important;
+  }
+  code {
+    background-color: #0f172a !important;
+    color: #7dd3fc !important;
+    border: 1px solid #1e3a8a !important;
+  }
+</style>
 
 | Integrante | Código | Rol | Qué hace y archivos asignados |
 |---|---|---|---|
