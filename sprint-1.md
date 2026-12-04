@@ -42,3 +42,20 @@ Captura con el uso y espacio libre de las particiones montadas: `/dev/sda1` en `
 
 Captura que evidencia el montaje persistente mediante `UUID` para `/`, `/boot/efi`, `swap` y `/home`.
 
+
+
+## Navegadores y editores
+**Comando ejecutado:** `date && dpkg -l | grep -E "firefox|chromium|mousepad|geany"`
+
+![Navegadores y editores instalados](img/Navegadores-edit-grafica.png)
+
+Captura que confirma la instalación de `chromium-browser`, `firefox`, `mousepad` y `geany` en `g07-grafica`.
+
+
+## Conexión SSH de `g07-grafica` hacia `g07-consola`
+**Comandos ejecutados:** `ssh eortiz@192.168.1.20` y `date`
+
+![Conexion SSH de grafica a consola](img/Conexion-de-grafica-a-consola.png)
+
+Captura que muestra la sesión remota iniciada desde `g07-grafica` hacia `192.168.1.20` con cambio de prompt y marca de tiempo en el host destino.
+
