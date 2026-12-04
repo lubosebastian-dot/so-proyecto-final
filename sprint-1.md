@@ -6,3 +6,5 @@
   <a href="https://lubosebastian-dot.github.io/so-proyecto-final/sprint-3.html"> Sprint 3: Cierre 🚪 </a>
 </div>
 
+
+![Particionamiento manual](img/Particiones-graficas.png)
