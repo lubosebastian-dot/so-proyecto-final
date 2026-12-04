@@ -8,15 +8,15 @@
 
 
 
-
+# (Xubuntu) parte grafica
 
 
 
 ## Particionamiento y `lsblk`
 **Comando ejecutado:** `date && lsblk`
 
-![Particionamiento manual](img/Particiones-graficas.png)  ![Arbol de bloques lsblk](img/lsblk-grafica.png)
-
+![Particionamiento manual](img/Particiones-graficas.png)  
+![Arbol de bloques lsblk](img/lsblk-grafica.png)
 
 En `Particiones-graficas.png` se muestra el particionamiento manual del disco virtual `sda` durante la instalación de Xubuntu, y en `lsblk grafica.png`  se verifica el árbol de bloques y puntos de montaje ya activos.
 
