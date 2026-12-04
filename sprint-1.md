@@ -24,13 +24,13 @@ En `Particiones-graficas.png` se muestra el particionamiento manual del disco vi
 * `sda2` (FAT32 / `/boot/efi`, ~1.1 GB): Destinada al arranque EFI en modo UEFI.
 * `sda3` (`swap`, ~2 GB): Espacio de intercambio para respaldar la memoria RAM.
 * `sda4` (ext4 / `/home`, ~8-8.7 GB): Separada para datos y configuraciones de usuario.
-
-
-![Uso de disco df -h](img/df-h-grafica.png)
-
-Captura (`jue 03 dic 2026 22:54:22 -05`) con el uso y espacio libre de las particiones montadas: `/dev/sda1` en `/` (14G total, 9.4G usado, 3.6G libre), `/dev/sda2` en `/boot/efi` (1.1G total, 6.4M usado, 1.1G libre) y `/dev/sda4` en `/home` (7.9G total, 336M usado, 7.1G libre), además de `tmpfs` y `loop`.
+  
 
 ## Montajes persistentes (`/etc/fstab`)
 **Comando ejecutado:** `date && cat /etc/fstab`
-  
+
+![Uso de disco df -h](img/df-h-grafica.png)
+
+Captura con el uso y espacio libre de las particiones montadas: `/dev/sda1` en `/` (14G total, 9.4G usado, 3.6G libre), `/dev/sda2` en `/boot/efi` (1.1G total, 6.4M usado, 1.1G libre) y `/dev/sda4` en `/home` (7.9G total, 336M usado, 7.1G libre), además de `tmpfs` y `loop`.
+
 
