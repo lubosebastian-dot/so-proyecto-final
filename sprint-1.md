@@ -61,8 +61,49 @@ Captura que muestra la sesión remota iniciada desde `g07-grafica` hacia `192.16
 
 
 
-## ROCKY LYNUX CONSOLA
-
+## Rocky Linux consola
 
 ## Discos, particiones y volúmenes LVM
+**Comando ejecutado:** `date && lsblk`
+
+![Arbol de bloques lsblk](img/1.jpeg)
+
+Captura que muestra la estructura del disco virtual `sda` (25 GB) en `g07-consola` con particionado manual y volúmenes lógicos LVM (`rlm_10-root`, `rlm_10-swap`, `rlm_10-var` y `rlm_10-home`), además de `/boot/efi`, `/boot` y `sr0`[cite: 1, 10].
+
+- `rlm_10-root` (`/`): asignada para el sistema base y paquetes principales con margen suficiente.
+- `rlm_10-swap` (`[SWAP]`): espacio de intercambio para apoyar la memoria RAM.
+- `rlm_10-var` (`/var`): dimensionada con mayor capacidad para datos variables, registros y contenedores/imágenes.
+- `rlm_10-home` (`/home`): destinada a los directorios y archivos de usuario[cite: 1, 10, 19].
+
+
+## Espacio en disco (`df -h`)
+**Comando ejecutado:** `date && df -h`
+
+![Uso de disco df -h](img/espacio%20y%20montajes.jpeg)
+
+Captura con el tamaño total, espacio usado, disponible y porcentaje de ocupación de los sistemas de archivos montados en `g07-consola` (`/` con 27% usado, `/boot`, `/boot/efi`, `/home`, `/var` y `tmpfs`)[cite: 2, 10].
+
+
+## Montajes persistentes (`/etc/fstab`)
+**Comando ejecutado:** `date && cat /etc/fstab`
+
+![Archivo fstab](img/montajes%20persistentes.jpeg)
+
+Captura que evidencia la configuración de montajes persistentes por `UUID` al inicio del sistema en `g07-consola` (`xfs`, `vfat` en `/boot/efi` y `swap`)[cite: 3, 10].
+
+
+## Herramientas instaladas en consola
+**Comando ejecutado:** `date && for cmd in make rsync curl git wget; do echo "=== $cmd ==="; $cmd --version | head -n 1; done`
+
+![Herramientas CLI instaladas](img/Verificación%20de%20herramientas.jpeg)
+
+Captura que comprueba la disponibilidad y versión de `make`, `rsync`, `curl`, `git` y `wget` en `g07-consola`[cite: 4, 10].
+
+
+## Conexión SSH hacia Ubuntu 26.10
+**Comandos ejecutados:** `ssh eortizflor@192.168.1.10` y `date`
+
+![Conexion SSH a Ubuntu 26.10](img/conexión%20hacia%20ubuntu.jpeg)
+
+Captura que muestra la sesión remota iniciada por SSH hacia el host con Ubuntu 26.10 y la verificación de fecha y hora (`date`) en el equipo remoto[cite: 5].
 
