@@ -11,7 +11,7 @@
 
 
 
-![Particionamiento manual](img/Particiones-graficas.png)
+
 ## Particionamiento y `lsblk`
 **Comando ejecutado:** `date && lsblk`
 
