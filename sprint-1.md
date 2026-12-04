@@ -25,5 +25,7 @@ En `Particiones-graficas.png` se muestra el particionamiento manual del disco vi
 * `sda3` (`swap`, ~2 GB): Espacio de intercambio para respaldar la memoria RAM.
 * `sda4` (ext4 / `/home`, ~8-8.7 GB): Separada para datos y configuraciones de usuario.
 
+
+![Uso de disco df -h](img/df -h-grafica.png)
   
 
