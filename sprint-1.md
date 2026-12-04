@@ -59,3 +59,10 @@ Captura que confirma la instalación de `chromium-browser`, `firefox`, `mousepad
 
 Captura que muestra la sesión remota iniciada desde `g07-grafica` hacia `192.168.1.20` con cambio de prompt y marca de tiempo en el host destino.
 
+
+
+## ROCKY LYNUX CONSOLA
+
+
+## Discos, particiones y volúmenes LVM
+
