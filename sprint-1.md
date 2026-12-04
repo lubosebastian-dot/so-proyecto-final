@@ -7,4 +7,8 @@
 </div>
 
 
+
+
+
+
 ![Particionamiento manual](img/Particiones-graficas.png)
