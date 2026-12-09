@@ -45,7 +45,7 @@ sudo -u emmanuel cat /tmp/prueba_sudo.txt ; echo "Exit permitido: $?" ; sudo -u 
 
 ## 3. Firewall 
 
-![Firewall](img/s2-p2-sudo.png)
+![Firewall](img/s2-p3-firewall.png)
 
 ### ¿Qué se hizo?
 Verificamos que el servicio de cortafuegos estuviera en ejecución, abrimos el puerto `8080/tcp` y consultamos la lista de puertos habilitados.
