@@ -87,12 +87,13 @@ date && ps -ef | grep -E "bash|xfce4-terminal" | grep -v grep
 
 ## 6. Script gráfico 
 
-
+![aviso](img/aviso_grafica.png)
 
 ### ¿Qué se hizo?
-Ejecutamos el script gráfico con su lanzador en el escritorio para mostrar un cuadro de aviso visual junto a la terminal con fecha y prompt.
+Creamos el script gráfico, configuramos su ícono en el escritorio y lo ejecutamos mostrando la ventana de aviso junto a la terminal con fecha y listado del directorio de scripts.
 
 ### Comandos
 ```bash
 date
-
+ls -la ~/scripts ~/Desktop
+```
