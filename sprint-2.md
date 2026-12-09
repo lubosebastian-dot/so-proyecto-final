@@ -116,3 +116,17 @@ EOF
 chmod +x ~/scripts/aviso_consola.sh
 date && ~/scripts/aviso_consola.sh ; echo "Código éxito: $?" ; ~/scripts/script_inexistente.sh ; echo "Código fallo: $?"
 ```
+
+## 8. Docker Engine
+
+![docker](img/docker-vm.png)
+
+### ¿Qué se hizo?
+Activamos el grupo `docker` en la sesión con `newgrp docker`, verificamos la versión de Docker y el listado de contenedores, y ejecutamos el contenedor `hello-world`.
+
+### Comandos
+```bash
+newgrp docker
+date && docker --version && docker ps -a
+docker run --rm hello-world && docker ps -a
+```
