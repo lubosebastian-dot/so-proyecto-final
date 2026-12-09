@@ -72,3 +72,15 @@ cat ~/.ssh/id_ed25519_s2.pub
 sudo dnf makecache -q
 ```
 
+## 5. Procesos 
+
+![Proces](img/procesos.png)
+
+### ¿Qué se hizo?
+Consultamos los primeros procesos activos del sistema con `ps aux` y filtramos los procesos de terminal y shell (`xfce4-terminal` y `bash`) mediante `ps -ef` y `grep`.
+
+### Comandos
+```bash
+date && ps aux | head -n 15
+date && ps -ef | grep -E "bash|xfce4-terminal" | grep -v grep
+
