@@ -1,3 +1,22 @@
+<style>
+  pre,
+  pre code,
+  .highlight,
+  .highlight pre,
+  .highlight code,
+  div.highlighter-rouge .highlight {
+    background-color: #0d0d12 !important;
+    color: #c084fc !important;
+    border-radius: 6px;
+  }
+
+  pre code span,
+  .highlight code span {
+    color: #c084fc !important;
+    background: transparent !important;
+  }
+</style>
+
 <div class="nav-bar">
   <a href="https://lubosebastian-dot.github.io/so-proyecto-final/"> Inicio 🏠 </a>
   <a href="https://lubosebastian-dot.github.io/so-proyecto-final/plan/plan-de-trabajo.html"> Plan de trabajo 📋 </a>
