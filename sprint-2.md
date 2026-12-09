@@ -97,3 +97,22 @@ Creamos el script gráfico, configuramos su ícono en el escritorio y lo ejecuta
 date
 ls -la ~/scripts ~/Desktop
 ```
+
+## 7. Script de consola 
+
+![aviso de consola](img/aviso_consola.png)
+
+### ¿Qué se hizo?
+Creamos el script `~/scripts/aviso_consola.sh`, le asignamos permisos de ejecución con `chmod +x` y probamos una ejecución válida y otra fallida mostrando sus códigos de salida (`$?`).
+
+### Comandos
+```bash
+mkdir -p ~/scripts && cat << 'EOF' > ~/scripts/aviso_consola.sh
+#!/usr/bin/env bash
+echo "=== Sprint 2 - Script de Consola ==="
+echo "Usuario: $USER \vert{} Host:$(hostname)"
+date
+EOF
+chmod +x ~/scripts/aviso_consola.sh
+date && ~/scripts/aviso_consola.sh ; echo "Código éxito: $?" ; ~/scripts/script_inexistente.sh ; echo "Código fallo: $?"
+```
