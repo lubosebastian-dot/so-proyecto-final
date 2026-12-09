@@ -29,7 +29,7 @@ ls -ld /srv/proyecto
 sudo -u invitado touch /srv/proyecto/prueba_invitado.txt
 ```
 
-## 2. Sudo y permisos (`s2-p2-sudo.png`)
+## 2. Sudo y permisos 
 
 
 ![Sudo y permisos en archivo de prueba](img/s2-p2-sudo.png)
@@ -41,7 +41,21 @@ Copiamos un archivo de prueba a `/tmp/prueba_sudo.txt`, asignamos su propietario
 ```bash
 date && sudo cp ~/archivo_prueba.txt /tmp/prueba_sudo.txt && sudo chown eortiz:proyecto /tmp/prueba_sudo.txt && sudo chmod 640 /tmp/prueba_sudo.txt && ls -l /tmp/prueba_sudo.txt
 sudo -u emmanuel cat /tmp/prueba_sudo.txt ; echo "Exit permitido: $?" ; sudo -u invitado cat /tmp/prueba_sudo.txt ; echo "Exit denegado: $?"
+```
 
+## 3. Firewall 
 
+![Firewall](img/s2-p2-sudo.png)
+
+### ¿Qué se hizo?
+Verificamos que el servicio de cortafuegos estuviera en ejecución, abrimos el puerto `8080/tcp` y consultamos la lista de puertos habilitados.
+
+### Comandos
+```bash
+date
+sudo firewall-cmd --state
+sudo firewall-cmd --add-port=8080/tcp
+sudo firewall-cmd --list-ports
+```
 
 
