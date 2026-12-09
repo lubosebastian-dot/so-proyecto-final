@@ -12,7 +12,7 @@
 
 ## 1. Usuarios y grupo 
 
-![Creación del grupo](img/grupo_proyecto.png)
+![Creación del grupo](img/Grupo_proyecto.png)
 
 
 ### ¿Qué se hizo?
