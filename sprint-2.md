@@ -83,4 +83,16 @@ Consultamos los primeros procesos activos del sistema con `ps aux` y filtramos l
 ```bash
 date && ps aux | head -n 15
 date && ps -ef | grep -E "bash|xfce4-terminal" | grep -v grep
+```
+
+## 6. Script gráfico 
+
+
+
+### ¿Qué se hizo?
+Ejecutamos el script gráfico con su lanzador en el escritorio para mostrar un cuadro de aviso visual junto a la terminal con fecha y prompt.
+
+### Comandos
+```bash
+date
 
