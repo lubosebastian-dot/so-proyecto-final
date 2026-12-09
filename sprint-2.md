@@ -45,7 +45,7 @@ sudo -u emmanuel cat /tmp/prueba_sudo.txt ; echo "Exit permitido: $?" ; sudo -u 
 
 ## 3. Firewall 
 
-
+![Cortafuegos](img/s2-p3-firewall.png)
 
 ### ¿Qué se hizo?
 Verificamos que el servicio de cortafuegos estuviera en ejecución, abrimos el puerto `8080/tcp` y consultamos la lista de puertos habilitados.
@@ -70,4 +70,5 @@ Mostramos la clave pública SSH (`ed25519`) generada para el Sprint 2 y ejecutam
 date
 cat ~/.ssh/id_ed25519_s2.pub
 sudo dnf makecache -q
+```
 
