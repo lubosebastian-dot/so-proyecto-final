@@ -45,7 +45,7 @@ sudo -u emmanuel cat /tmp/prueba_sudo.txt ; echo "Exit permitido: $?" ; sudo -u 
 
 ## 3. Firewall 
 
-![Firewall](img/s2-p3-firewall.png)
+
 
 ### ¿Qué se hizo?
 Verificamos que el servicio de cortafuegos estuviera en ejecución, abrimos el puerto `8080/tcp` y consultamos la lista de puertos habilitados.
@@ -58,4 +58,16 @@ sudo firewall-cmd --add-port=8080/tcp
 sudo firewall-cmd --list-ports
 ```
 
+## 4. Llave SSH y actualización 
+
+![SHH](img/s2-p4-ssh-update.png)
+
+### ¿Qué se hizo?
+Mostramos la clave pública SSH (`ed25519`) generada para el Sprint 2 y ejecutamos la actualización de caché de metadatos de paquetes.
+
+### Comandos
+```bash
+date
+cat ~/.ssh/id_ed25519_s2.pub
+sudo dnf makecache -q
 
