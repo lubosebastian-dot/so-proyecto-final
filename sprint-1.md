@@ -107,3 +107,7 @@ Captura que comprueba la disponibilidad y versión de `make`, `rsync`, `curl`, `
 
 Captura que muestra la sesión remota iniciada por SSH hacia el host con Ubuntu 26.10 y la verificación de fecha y hora (`date`) en el equipo remoto[cite: 5].
 
+
+## instalación limpia 
+
+## instalación consola
