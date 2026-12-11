@@ -116,7 +116,7 @@ date
 ls -la ~/scripts ~/Desktop
 ```
 
-## 7. Script de consola 
+## 7. 
 
 ![aviso de consola](img/aviso_consola.png)
 
