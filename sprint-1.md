@@ -112,8 +112,7 @@ Captura que muestra la sesión remota iniciada por SSH hacia el host con Ubuntu 
 
 
 ## instalación consola
-
-
+![Instantánea instalacion-limpia en g07-consola](img/instalacion%20consola%20.jpeg)
 
 ## instalación grafica
-
+![Instantánea instalacion-limpia en g07-grafica](img/instalacion%20grafica%20.jpeg)
