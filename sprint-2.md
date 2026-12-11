@@ -27,7 +27,7 @@
 
 
 
-# Evidencias de Administración 
+#  
 
 ## 1. usaurios y grupo 
 ![Creación del grupo](img/grupo-proyecto.png)
