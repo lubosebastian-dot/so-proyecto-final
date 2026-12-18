@@ -22,12 +22,11 @@ Confirma que las imágenes `emmaj9/g07-alpine:1.0` y `g07-alpine:1.0` están pre
 
 Muestra la escritura y lectura de `codigo_sprint3.txt` (`ND07-A3WB`) en el directorio `home` del usuario `eortiz` junto con la fecha y hora de verificación.
 
-### 4. Ficha del sistema operativo: Rocky Linux 10.3
-![Ficha del sistema operativo Rocky Linux 10.3](img/Entorno%20Ficha%20VM.png)
+
 
 Documenta el entorno de la máquina virtual (`Rocky Linux 10.3 Red Quartz`, familia RHEL/CentOS/Fedora y soporte hasta `2035-05-31`).
 
-### 5. Estado activo de Docker y Minikube (Control Plane)
+### 4. Estado activo de Docker y Minikube (Control Plane)
 ![Estado activo de Docker y Minikube](img/docker%20active.png)
 
 Verifica que `docker.service` está `active` y que Minikube tiene `host`, `kubelet` y `apiserver` en `Running` con `kubeconfig` configurado.
