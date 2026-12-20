@@ -34,10 +34,12 @@ Verifica que `docker.service` está `active` y que Minikube tiene `host`, `kubel
 
 
 ## Video final — Aporte Emmanuel Ortiz
-- Archivo / evidencia: `video_1.mp4` (versión final, ~01:54)
+- Archivo / evidencia: `video_1.mp4` (versión final)
 - Enlace de entrega: [Ver video en GitHub Release](https://github.com/lubosebastian-dot/so-proyecto-final/releases/download/v1.0-Ortiz/VID_20261220_131552.mp4)
 - Aclaración técnica del relato: se documentan las VMs de **Rocky Linux** (2 GB RAM) y **Xubuntu** (ampliada a 4 GB RAM), particionamiento (`swap`, `/`, `/home`), resolución de IP dinámica y comandos de verificación (`df -h`, inspección de archivos en `/etc`).
-- 
+
+## Captura del código exigido
+ **Pongo captura por si no se alcanza a ver en el vídeo**
 
 
 
