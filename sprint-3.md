@@ -30,3 +30,14 @@ Documenta el entorno de la máquina virtual (`Rocky Linux 10.3 Red Quartz`, fami
 ![Estado activo de Docker y Minikube](img/docker%20active.png)
 
 Verifica que `docker.service` está `active` y que Minikube tiene `host`, `kubelet` y `apiserver` en `Running` con `kubeconfig` configurado.
+
+
+
+## Video final — Aporte Emmanuel Ortiz
+- Archivo / evidencia: `video_1.mp4` (versión final, ~01:54)
+- Enlace de entrega: [Ver video en GitHub Release](https://github.com/lubosebastian-dot/so-proyecto-final/releases/download/v1.0-Ortiz/VID_20261220_131552.mp4)
+- Aclaración técnica del relato: se documentan las VMs de **Rocky Linux** (2 GB RAM) y **Xubuntu** (ampliada a 4 GB RAM), particionamiento (`swap`, `/`, `/home`), resolución de IP dinámica y comandos de verificación (`df -h`, inspección de archivos en `/etc`).
+- 
+
+
+
