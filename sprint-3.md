@@ -95,3 +95,16 @@ Se adjunta esta captura limpia en consola como respaldo por si en el video (`VID
 - **Respaldo de verificación en consola:**
 ![balanta aporte](img/evidencia_adrian1.jpeg)
 Se adjunta esta captura limpia en consola como respaldo por si en el video (`video_adrian.mp4`) la salida resulta difícil de leer.
+
+### Video Final - Aporte Sebastián Lubo Mejía
+- Archivo / evidencia: `video_sebastian.mp4` (Versión final)
+- Integridad (SHA-256): `ded0fd378469288bf02c6f353ad5817f8ce8248020e3a25d8339f9b560d4ce6f`
+- Enlace de entrega: https://github.com/lubosebastian-dot/so-proyecto-final/releases/download/v1.0-lubo/sustentacion.mp4
+- Aclaración técnica del relato: Participación en la organización del repositorio (Sprint 0), configuración de máquinas virtuales en VirtualBox (Xubuntu y Rocky Linux 10.3), documentación de SSH y particionamiento, activación de Docker (`docker.service` con `iptables-nft` y `/usr/bin/systemctl`), despliegue de clúster Kubernetes con `minikube` (driver `docker`, `--memory=2048mb --cpus=2`), validación con `demo-nginx` (despliegue, escalado, servicio y prueba interna con `curl`) y limpieza de recursos.
+
+## Captura del código exigido
+- **Respaldo de verificación en consola:**
+<img width="1278" height="523" alt="WhatsApp Image 2026-12-21 at 12 21 41 PM" src="https://github.com/user-attachments/assets/fcca3824-3c56-4196-86b1-25f7efec8abc" />
+
+Se adjunta esta captura limpia en consola como respaldo por si en el video (`video_sebastian.mp4`) la salida resulta difícil de leer.
+
