@@ -32,15 +32,9 @@ Documenta el entorno de la máquina virtual (`Rocky Linux 10.3 Red Quartz`, fami
 Verifica que `docker.service` está `active` y que Minikube tiene `host`, `kubelet` y `apiserver` en `Running` con `kubeconfig` configurado.
 
 
-# Práctica de Kubernetes con Minikube
+## 5. Inicio de Minikube y verificación del clúster
 
-Documentación del despliegue, prueba de conectividad y limpieza de una aplicación **Nginx** en un clúster local de Kubernetes usando **Minikube** sobre Rocky Linux.
-
----
-
-## 1. Inicio de Minikube y verificación del clúster
-
-![Inicio de Minikube y nodo](minikube%20y%20nodo.png)
+![Inicio de Minikube y nodo](img/minikube%20y%20nodo.png)
 
 * **Configuración del clúster:** Se confirma que `kubectl` quedó configurado para trabajar con el clúster local `minikube` y el namespace `default` por defecto.
 * **Verificación de nodos (`kubectl get nodes`):** Muestra que el nodo principal `minikube` (con rol `control-plane`) está activo en estado `Ready` con Kubernetes `v1.37.0`.
@@ -48,9 +42,9 @@ Documentación del despliegue, prueba de conectividad y limpieza de una aplicaci
 
 ---
 
-## 2. Creación, exposición y escalado del Deployment
+## 6. Creación, exposición y escalado del Deployment
 
-![Creación y escalado del deployment](deployment.png)
+![Creación y escalado del deployment](img/deployment.png)
 
 * **Creación del despliegue (`kubectl create deployment demo-nginx --image=nginx:alpine`):** Despliega la aplicación `demo-nginx` usando la imagen ligera `nginx:alpine`.
 * **Exposición del servicio (`kubectl expose deployment demo-nginx --port=80 --target-port=80`):** Crea un servicio interno de tipo `ClusterIP` en el puerto `80/TCP` para enrutar el tráfico hacia los pods.
@@ -59,9 +53,9 @@ Documentación del despliegue, prueba de conectividad y limpieza de una aplicaci
 
 ---
 
-## 3. Prueba de conectividad con un Pod temporal
+## 7. Prueba de conectividad con un Pod temporal
 
-![Prueba con pod temporal](pod%20temporal.png)
+![Prueba con pod temporal](img/pod%20temporal.png)
 
 * **Ejecución de pod efímero (`kubectl run curl-test --rm -i --tty --image=curlimages/curl -- curl -sI http://demo-nginx`):** Levanta un contenedor temporal con `curl` para probar la conectividad interna contra el nombre DNS del servicio `demo-nginx`.
 * **Petición HTTP:** El parámetro `-sI` realiza una consulta silenciosa para obtener únicamente las cabeceras de respuesta del servidor web.
@@ -70,14 +64,13 @@ Documentación del despliegue, prueba de conectividad y limpieza de una aplicaci
 
 ---
 
-## 4. Limpieza de recursos
+## 8. Limpieza de recursos
 
-![Eliminación de prueba](eliminacion%20de%20prueba.png)
+![Eliminación de prueba](img/eliminacion-de-prueba.png)
 
 * **Eliminación del servicio (`kubectl delete svc demo-nginx`):** Borra el servicio interno expuesto para la prueba.
 * **Eliminación del despliegue (`kubectl delete deployment demo-nginx`):** Elimina el despliegue `demo-nginx` junto con sus réplicas (pods) asociadas.
 * **Optimización de recursos:** Esta limpieza libera memoria RAM y CPU en el clúster para no sobrecargar la máquina virtual.
-
 
 
 
