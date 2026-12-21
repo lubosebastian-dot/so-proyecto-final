@@ -66,7 +66,8 @@ Verifica que `docker.service` está `active` y que Minikube tiene `host`, `kubel
 
 ## 8. Limpieza de recursos
 
-![Eliminación de prueba](img/eliminacion-de-prueba.png)
+<img width="862" height="110" alt="eliminacion de prueba " src="https://github.com/user-attachments/assets/2408d74b-23b1-4c8a-a5d5-c4f3da26e111" />
+
 
 * **Eliminación del servicio (`kubectl delete svc demo-nginx`):** Borra el servicio interno expuesto para la prueba.
 * **Eliminación del despliegue (`kubectl delete deployment demo-nginx`):** Elimina el despliegue `demo-nginx` junto con sus réplicas (pods) asociadas.
