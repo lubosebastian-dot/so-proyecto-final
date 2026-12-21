@@ -85,3 +85,7 @@ Verifica que `docker.service` está `active` y que Minikube tiene `host`, `kubel
 ![Ortiz Aporte](img/IMG-20261220-WA0006.jpg)
 Se adjunta esta captura limpia en consola como respaldo por si en el video (`VID_20261220_131552.mp4`) la salida resulta difícil de leer.
 
+
+### Video Final - Aporte Adrián Balanta 
+- Archivo /evidencia: `video_adrian.mp4` (Versión final)
+- Enlace de entrega:
