@@ -93,5 +93,5 @@ Se adjunta esta captura limpia en consola como respaldo por si en el video (`VID
 
 ## Captura del código exigido
 - **Respaldo de verificación en consola:**
-![balanta aporte](img/)
+![balanta aporte](img/evidencia_adrian.´jpeg)
 Se adjunta esta captura limpia en consola como respaldo por si en el video (`video_adrian.mp4`) la salida resulta difícil de leer.
