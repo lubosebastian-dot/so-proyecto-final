@@ -88,4 +88,10 @@ Se adjunta esta captura limpia en consola como respaldo por si en el video (`VID
 
 ### Video Final - Aporte Adrián Balanta 
 - Archivo /evidencia: `video_adrian.mp4` (Versión final)
-- Enlace de entrega:
+- Enlace de entrega:** [Ver video en GitHub Relase](https://github.com/lubosebastian-dot/so-proyecto-final/releases/download/v1.0-balanta/video_adrian.mp4)
+- Aclaración técnica del relato:** Gestión del reposito en GitHub y publicación del sitio en GitHub Pages (`https://lubosebastian-dot.github.io/so-proyecto-final/`), Organización de sprints, navegacion, estilos visuales en axul y negro, registro de cambios mediante commits, y desarollo de los 3 primeros puntos del sprint 3 (Dockerfile comentado desde la imagen base, ciclo de vida del contenedor y publicación en Docker Hub con README).
+
+## Captura del código exigido
+- **Respaldo de verificación en consola:**
+![balanta aporte](img/)
+Se adjunta esta captura limpia en consola como respaldo por si en el video (`video_adrian.mp4`) la salida resulta difícil de leer.
